@@ -8995,7 +8995,8 @@
     "fecha": "2026-11-25",
     "asunto": "ENTRECANALES, hay contactos en Madrid esperándote",
     "messageId": "<202611251739.73360065953@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-11-29"
   },
   {
     "email": "info@adnconstruccion.com",

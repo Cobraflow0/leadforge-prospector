@@ -9007,7 +9007,8 @@
     "fecha": "2026-11-26",
     "asunto": "Cómo conseguir clientes en Molins de Rei sin llamadas en frío",
     "messageId": "<202611261721.40302354556@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-11-30"
   },
   {
     "email": "comercial@distrai.es",
@@ -9018,6 +9019,18 @@
     "fecha": "2026-11-26",
     "asunto": "Cómo conseguir clientes en Valladolid sin llamadas en frío",
     "messageId": "<202611261739.99549682794@smtp-relay.mailin.fr>",
+    "status": "sent",
+    "toque2_fecha": "2026-11-30"
+  },
+  {
+    "email": "contacto@voltasp.com",
+    "nombre": "Volta Marbella | Reformas en Marbella",
+    "web": "https://voltasp.com",
+    "ciudad": "San Pedro Alcántara",
+    "sector": "empresas de reformas",
+    "fecha": "2026-11-30",
+    "asunto": "Cómo conseguir clientes en San Pedro Alcántara sin llamadas en frío",
+    "messageId": "<202611301946.59582876870@smtp-relay.mailin.fr>",
     "status": "sent"
   }
 ]

@@ -9032,5 +9032,16 @@
     "asunto": "Cómo conseguir clientes en San Pedro Alcántara sin llamadas en frío",
     "messageId": "<202611301946.59582876870@smtp-relay.mailin.fr>",
     "status": "sent"
+  },
+  {
+    "email": "contacto@voltaestepona.com",
+    "nombre": "Volta Estepona | Reformas en Estepona",
+    "web": "https://voltaestepona.com/",
+    "ciudad": "Estepona",
+    "sector": "empresas de reformas",
+    "fecha": "2026-12-02",
+    "asunto": "Clientes nuevos en Estepona — sin publicidad",
+    "messageId": "<202612020340.51551283656@smtp-relay.mailin.fr>",
+    "status": "sent"
   }
 ]

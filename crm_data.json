@@ -8996,7 +8996,8 @@
     "asunto": "ENTRECANALES, hay contactos en Madrid esperándote",
     "messageId": "<202611251739.73360065953@smtp-relay.mailin.fr>",
     "status": "sent",
-    "toque2_fecha": "2026-11-29"
+    "toque2_fecha": "2026-11-29",
+    "toque3_fecha": "2026-12-04"
   },
   {
     "email": "info@adnconstruccion.com",
@@ -9031,7 +9032,8 @@
     "fecha": "2026-11-30",
     "asunto": "Cómo conseguir clientes en San Pedro Alcántara sin llamadas en frío",
     "messageId": "<202611301946.59582876870@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-04"
   },
   {
     "email": "contacto@voltaestepona.com",

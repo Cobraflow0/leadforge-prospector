@@ -9046,7 +9046,8 @@
     "fecha": "2026-12-02",
     "asunto": "Clientes nuevos en Estepona — sin publicidad",
     "messageId": "<202612020340.51551283656@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-06"
   },
   {
     "email": "luis@remaiser.es",

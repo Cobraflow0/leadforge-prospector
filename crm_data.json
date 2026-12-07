@@ -9059,5 +9059,16 @@
     "asunto": "20 empresas en Leganés que podrían contratarte",
     "messageId": "<202612051557.60607489658@smtp-relay.mailin.fr>",
     "status": "sent"
+  },
+  {
+    "email": "grigbcn@gmail.com",
+    "nombre": "Reformas GRIG Barcelona",
+    "web": "https://grig.es/",
+    "ciudad": "Barcelona",
+    "sector": "empresas de reformas",
+    "fecha": "2026-12-07",
+    "asunto": "Reformas, hay contactos en Barcelona esperándote",
+    "messageId": "<202612072021.17122149685@smtp-relay.mailin.fr>",
+    "status": "sent"
   }
 ]

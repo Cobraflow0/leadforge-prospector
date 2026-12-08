@@ -9070,5 +9070,16 @@
     "asunto": "Reformas, hay contactos en Barcelona esperándote",
     "messageId": "<202612072021.17122149685@smtp-relay.mailin.fr>",
     "status": "sent"
+  },
+  {
+    "email": "info@desatascossantanderjota.es",
+    "nombre": "Desatascos Santander Jota",
+    "web": "https://desatascossantanderjota.es/",
+    "ciudad": "Santander",
+    "sector": "fontaneros",
+    "fecha": "2026-12-08",
+    "asunto": "Cómo conseguir clientes en Santander sin llamadas en frío",
+    "messageId": "<202612082000.26366029342@smtp-relay.mailin.fr>",
+    "status": "sent"
   }
 ]

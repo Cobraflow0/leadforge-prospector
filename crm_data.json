@@ -9035,7 +9035,8 @@
     "asunto": "Cómo conseguir clientes en San Pedro Alcántara sin llamadas en frío",
     "messageId": "<202611301946.59582876870@smtp-relay.mailin.fr>",
     "status": "sent",
-    "toque2_fecha": "2026-12-04"
+    "toque2_fecha": "2026-12-04",
+    "toque3_fecha": "2026-12-09"
   },
   {
     "email": "contacto@voltaestepona.com",
@@ -9058,7 +9059,8 @@
     "fecha": "2026-12-05",
     "asunto": "20 empresas en Leganés que podrían contratarte",
     "messageId": "<202612051557.60607489658@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-09"
   },
   {
     "email": "grigbcn@gmail.com",

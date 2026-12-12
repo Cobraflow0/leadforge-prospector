@@ -9048,7 +9048,8 @@
     "asunto": "Clientes nuevos en Estepona — sin publicidad",
     "messageId": "<202612020340.51551283656@smtp-relay.mailin.fr>",
     "status": "sent",
-    "toque2_fecha": "2026-12-06"
+    "toque2_fecha": "2026-12-06",
+    "toque3_fecha": "2026-12-11"
   },
   {
     "email": "luis@remaiser.es",
@@ -9071,7 +9072,8 @@
     "fecha": "2026-12-07",
     "asunto": "Reformas, hay contactos en Barcelona esperándote",
     "messageId": "<202612072021.17122149685@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-11"
   },
   {
     "email": "info@desatascossantanderjota.es",
@@ -9093,6 +9095,28 @@
     "fecha": "2026-12-11",
     "asunto": "Clientes nuevos en A Coruña — sin publicidad",
     "messageId": "<202612110025.41820079262@smtp-relay.mailin.fr>",
+    "status": "sent"
+  },
+  {
+    "email": "info@latermita.org",
+    "nombre": "La Termita",
+    "web": "https://latermita.org/",
+    "ciudad": "Zaragoza",
+    "sector": "carpinteros",
+    "fecha": "2026-12-12",
+    "asunto": "La, hay contactos en Zaragoza esperándote",
+    "messageId": "<202612120010.60857099789@smtp-relay.mailin.fr>",
+    "status": "sent"
+  },
+  {
+    "email": "info@carpinteriaebanisteriaanibal.com",
+    "nombre": "Anibal San José",
+    "web": "https://www.carpinteriaebanisteriaanibal.com",
+    "ciudad": "Salamanca",
+    "sector": "carpinteros",
+    "fecha": "2026-12-12",
+    "asunto": "Anibal, hay contactos en Salamanca esperándote",
+    "messageId": "<202612120053.74515576915@smtp-relay.mailin.fr>",
     "status": "sent"
   }
 ]

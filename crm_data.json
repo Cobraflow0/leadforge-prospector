@@ -9084,7 +9084,8 @@
     "fecha": "2026-12-08",
     "asunto": "Cómo conseguir clientes en Santander sin llamadas en frío",
     "messageId": "<202612082000.26366029342@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-12"
   },
   {
     "email": "manitassos24h@gmail.com",
@@ -9117,6 +9118,28 @@
     "fecha": "2026-12-12",
     "asunto": "Anibal, hay contactos en Salamanca esperándote",
     "messageId": "<202612120053.74515576915@smtp-relay.mailin.fr>",
+    "status": "sent"
+  },
+  {
+    "email": "info@cerrajerovigoatlantico.com",
+    "nombre": "Cerrajero Vigo Atlántico",
+    "web": "https://www.cerrajerovigoatlantico.com/",
+    "ciudad": "Vigo",
+    "sector": "cerrajeros",
+    "fecha": "2026-12-12",
+    "asunto": "Cómo conseguir clientes en Vigo sin llamadas en frío",
+    "messageId": "<202612122350.38468351581@smtp-relay.mailin.fr>",
+    "status": "sent"
+  },
+  {
+    "email": "info@construccionesyreformas-valencia.com",
+    "nombre": "Construcciones y Reformas Valencia",
+    "web": "https://construccionesyreformas-valencia.com/",
+    "ciudad": "Valencia",
+    "sector": "empresas de reformas",
+    "fecha": "2026-12-12",
+    "asunto": "Cómo conseguir clientes en Valencia sin llamadas en frío",
+    "messageId": "<202612122358.61056423620@smtp-relay.mailin.fr>",
     "status": "sent"
   }
 ]

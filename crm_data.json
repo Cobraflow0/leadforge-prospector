@@ -9061,7 +9061,8 @@
     "asunto": "20 empresas en Leganés que podrían contratarte",
     "messageId": "<202612051557.60607489658@smtp-relay.mailin.fr>",
     "status": "sent",
-    "toque2_fecha": "2026-12-09"
+    "toque2_fecha": "2026-12-09",
+    "toque3_fecha": "2026-12-15"
   },
   {
     "email": "grigbcn@gmail.com",
@@ -9096,7 +9097,8 @@
     "fecha": "2026-12-11",
     "asunto": "Clientes nuevos en A Coruña — sin publicidad",
     "messageId": "<202612110025.41820079262@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-15"
   },
   {
     "email": "info@latermita.org",

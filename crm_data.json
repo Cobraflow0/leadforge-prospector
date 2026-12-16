@@ -9074,7 +9074,8 @@
     "asunto": "Reformas, hay contactos en Barcelona esperándote",
     "messageId": "<202612072021.17122149685@smtp-relay.mailin.fr>",
     "status": "sent",
-    "toque2_fecha": "2026-12-11"
+    "toque2_fecha": "2026-12-11",
+    "toque3_fecha": "2026-12-16"
   },
   {
     "email": "info@desatascossantanderjota.es",
@@ -9109,7 +9110,8 @@
     "fecha": "2026-12-12",
     "asunto": "La, hay contactos en Zaragoza esperándote",
     "messageId": "<202612120010.60857099789@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-16"
   },
   {
     "email": "info@carpinteriaebanisteriaanibal.com",
@@ -9120,7 +9122,8 @@
     "fecha": "2026-12-12",
     "asunto": "Anibal, hay contactos en Salamanca esperándote",
     "messageId": "<202612120053.74515576915@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-16"
   },
   {
     "email": "info@cerrajerovigoatlantico.com",
@@ -9131,7 +9134,8 @@
     "fecha": "2026-12-12",
     "asunto": "Cómo conseguir clientes en Vigo sin llamadas en frío",
     "messageId": "<202612122350.38468351581@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-16"
   },
   {
     "email": "info@construccionesyreformas-valencia.com",
@@ -9142,6 +9146,18 @@
     "fecha": "2026-12-12",
     "asunto": "Cómo conseguir clientes en Valencia sin llamadas en frío",
     "messageId": "<202612122358.61056423620@smtp-relay.mailin.fr>",
+    "status": "sent",
+    "toque2_fecha": "2026-12-16"
+  },
+  {
+    "email": "kiril@revivequality.com",
+    "nombre": "Revive Quality Home Renovations BCN",
+    "web": "https://revivequality.com/",
+    "ciudad": "Barcelona",
+    "sector": "empresas de reformas",
+    "fecha": "2026-12-16",
+    "asunto": "Cómo conseguir clientes en Barcelona sin llamadas en frío",
+    "messageId": "<202612160320.75006404617@smtp-relay.mailin.fr>",
     "status": "sent"
   }
 ]

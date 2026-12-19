@@ -9160,5 +9160,27 @@
     "asunto": "Cómo conseguir clientes en Barcelona sin llamadas en frío",
     "messageId": "<202612160320.75006404617@smtp-relay.mailin.fr>",
     "status": "sent"
+  },
+  {
+    "email": "info@valenciafontaneros.com",
+    "nombre": "Tot Repara",
+    "web": "https://valenciafontaneros.com/",
+    "ciudad": "Valencia",
+    "sector": "fontaneros",
+    "fecha": "2026-12-19",
+    "asunto": "Tot, hay contactos en Valencia esperándote",
+    "messageId": "<202612191316.67968464743@smtp-relay.mailin.fr>",
+    "status": "sent"
+  },
+  {
+    "email": "fontaneriayrefornasj.pardo@hotmail.com",
+    "nombre": "J. Pardo",
+    "web": "",
+    "ciudad": "Alicante",
+    "sector": "fontaneros",
+    "fecha": "2026-12-19",
+    "asunto": "J., hay contactos en Alicante esperándote",
+    "messageId": "<202612191334.22952864399@smtp-relay.mailin.fr>",
+    "status": "sent"
   }
 ]

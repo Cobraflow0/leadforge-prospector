@@ -9100,7 +9100,8 @@
     "asunto": "Clientes nuevos en A Coruña — sin publicidad",
     "messageId": "<202612110025.41820079262@smtp-relay.mailin.fr>",
     "status": "sent",
-    "toque2_fecha": "2026-12-15"
+    "toque2_fecha": "2026-12-15",
+    "toque3_fecha": "2026-12-20"
   },
   {
     "email": "info@latermita.org",
@@ -9159,7 +9160,8 @@
     "fecha": "2026-12-16",
     "asunto": "Cómo conseguir clientes en Barcelona sin llamadas en frío",
     "messageId": "<202612160320.75006404617@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-20"
   },
   {
     "email": "info@valenciafontaneros.com",
@@ -9181,6 +9183,17 @@
     "fecha": "2026-12-19",
     "asunto": "J., hay contactos en Alicante esperándote",
     "messageId": "<202612191334.22952864399@smtp-relay.mailin.fr>",
+    "status": "sent"
+  },
+  {
+    "email": "info@cerrajeroszaragoza.es",
+    "nombre": "Cerrajeros Zaragoza - El Cerrajero De TikTok",
+    "web": "https://www.cerrajeroszaragoza.es",
+    "ciudad": "Zaragoza",
+    "sector": "cerrajeros",
+    "fecha": "2026-12-20",
+    "asunto": "Cómo conseguir clientes en Zaragoza sin llamadas en frío",
+    "messageId": "<202612201340.28484300219@smtp-relay.mailin.fr>",
     "status": "sent"
   }
 ]

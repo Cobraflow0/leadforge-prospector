@@ -9199,5 +9199,38 @@
     "asunto": "Cómo conseguir clientes en Zaragoza sin llamadas en frío",
     "messageId": "<202612201340.28484300219@smtp-relay.mailin.fr>",
     "status": "sent"
+  },
+  {
+    "email": "info@reformasbarcelonapro.com",
+    "nombre": "Reformas Barcelona pro",
+    "web": "https://reformasbarcelonapro.com",
+    "ciudad": "Barcelona",
+    "sector": "empresas de reformas",
+    "fecha": "2026-12-22",
+    "asunto": "Clientes nuevos en Barcelona — sin publicidad",
+    "messageId": "<202612221440.96393505915@smtp-relay.mailin.fr>",
+    "status": "sent"
+  },
+  {
+    "email": "info@materialdefisioterapiaonline.es",
+    "nombre": "Material de Fisioterapia Online S.L.",
+    "web": "https://materialdefisioterapiaonline.es",
+    "ciudad": "Pontevedra",
+    "sector": "empresas de reformas",
+    "fecha": "2026-12-22",
+    "asunto": "Clientes nuevos en Pontevedra — sin publicidad",
+    "messageId": "<202612221440.71938825132@smtp-relay.mailin.fr>",
+    "status": "sent"
+  },
+  {
+    "email": "info@dysercohospitality.com",
+    "nombre": "DYSERCO",
+    "web": "https://www.dysercohospitality.com",
+    "ciudad": "Badalona (Barcelona)",
+    "sector": "electricistas",
+    "fecha": "2026-12-22",
+    "asunto": "Clientes nuevos en Badalona (Barcelona) — sin publicidad",
+    "messageId": "<202612221440.11997750169@smtp-relay.mailin.fr>",
+    "status": "sent"
   }
 ]

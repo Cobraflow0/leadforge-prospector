@@ -9176,7 +9176,8 @@
     "fecha": "2026-12-19",
     "asunto": "Tot, hay contactos en Valencia esperándote",
     "messageId": "<202612191316.67968464743@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-23"
   },
   {
     "email": "fontaneriayrefornasj.pardo@hotmail.com",
@@ -9187,7 +9188,8 @@
     "fecha": "2026-12-19",
     "asunto": "J., hay contactos en Alicante esperándote",
     "messageId": "<202612191334.22952864399@smtp-relay.mailin.fr>",
-    "status": "sent"
+    "status": "sent",
+    "toque2_fecha": "2026-12-23"
   },
   {
     "email": "info@cerrajeroszaragoza.es",

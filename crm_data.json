@@ -9178,7 +9178,8 @@
     "asunto": "Tot, hay contactos en Valencia esperándote",
     "messageId": "<202612191316.67968464743@smtp-relay.mailin.fr>",
     "status": "sent",
-    "toque2_fecha": "2026-12-23"
+    "toque2_fecha": "2026-12-23",
+    "toque3_fecha": "2026-12-28"
   },
   {
     "email": "fontaneriayrefornasj.pardo@hotmail.com",
@@ -9190,7 +9191,8 @@
     "asunto": "J., hay contactos en Alicante esperándote",
     "messageId": "<202612191334.22952864399@smtp-relay.mailin.fr>",
     "status": "sent",
-    "toque2_fecha": "2026-12-23"
+    "toque2_fecha": "2026-12-23",
+    "toque3_fecha": "2026-12-28"
   },
   {
     "email": "info@cerrajeroszaragoza.es",
@@ -9239,5 +9241,16 @@
     "messageId": "<202612221440.11997750169@smtp-relay.mailin.fr>",
     "status": "sent",
     "toque2_fecha": "2026-12-26"
+  },
+  {
+    "email": "tu@email.com",
+    "nombre": "Climelectric",
+    "web": "https://www.climelectric.com/",
+    "ciudad": "Valencia",
+    "sector": "empresas de climatización",
+    "fecha": "2026-12-28",
+    "asunto": "Cómo conseguir clientes en Valencia sin llamadas en frío",
+    "messageId": "<202612281718.33555270689@smtp-relay.mailin.fr>",
+    "status": "sent"
   }
 ]
